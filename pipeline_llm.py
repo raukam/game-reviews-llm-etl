@@ -36,7 +36,7 @@ def analizar_con_ia(texto_comentario: str, max_reintentos: int = 3) -> dict:
     for intento in range(1, max_reintentos + 1):
         try:
             response = client.models.generate_content(
-                model="gemini-3-flash-preview",
+                model="gemini-3.5-flash-lite",
                 contents=prompt,
                 config={
                     "response_mime_type": "application/json",
